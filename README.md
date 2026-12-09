@@ -1,6 +1,5 @@
-
 <!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=220&section=header&text=Library%20Management%20System%20%26%20API&fontSize=32&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Sistema%20de%20Gestão%20Bibliotecária%20com%20Laravel%20e%20API%20REST&descAlignY=55&descSize=16"/>
+<img width="100%" alt="Library Management System" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=220&section=header&text=Library%20Management%20System&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Laravel%20%7C%20REST%20API%20%7C%20Library%20Management&descAlignY=55&descSize=17"/>
 
 <div align="center">
 
